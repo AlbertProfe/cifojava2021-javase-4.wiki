@@ -15,7 +15,7 @@ JPA @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
 - amazonDeliver2 : `n:m` 
    - OrderService <> Vehicle
 - amazonDeliver3 : `n:m` without @Entity
- - Shop <> Product
+  - Shop <> Product
  
 
 
