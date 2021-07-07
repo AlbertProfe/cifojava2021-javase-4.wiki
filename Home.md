@@ -1,12 +1,13 @@
 Welcome to the cifojava2021-javase-4 wiki!
 
 # cifojava2021-javase-4
-JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable and @RestController
+JPA @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
 - Spring Boot JPA **without** @Controller, View and Thymeleaf
 - So we use **CommandLineRunner** to test JPA _entities_.
 - Applications.properties
 - Classes: JPA @Entity Employee and CrudRepository Interface
 - Database: H2 (local or in Memory) and ddl.auto
+JPA **and REST API** @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable and @RestController
 - Rest Controller (Postman and Swagger)
 
 
