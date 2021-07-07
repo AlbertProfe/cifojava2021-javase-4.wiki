@@ -35,8 +35,7 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
       - Postman and Swagger
       - @JsonIdentityInfo(generator = ObjectIdGenerators.PropertyGenerator.class, property = "id") at _entities_
  
-
-<img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png" width="600">
+<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png" width="600"></a>
 
 ## employeeExpenses (java-EE spring)
 
