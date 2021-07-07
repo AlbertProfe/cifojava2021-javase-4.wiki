@@ -28,10 +28,10 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
 
 ## employeeExpenses (java-EE spring)
 
-- employeeExpenses 
-- employeeExpenses2
-- employeeExpenses3
-- employeeExpenses4
-- employeeExpenses4
+- employeeExpenses: `1:m` uniderctional 
+- employeeExpenses2: `n:m` bidectioanl
+- employeeExpenses3: `n:m` TA without @Entity
+- employeeExpenses4: `n:m` TA as @Entity
+- employeeExpenses4: `n:m` TA as two @Entity
 
 
