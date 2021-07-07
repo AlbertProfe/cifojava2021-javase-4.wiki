@@ -32,7 +32,8 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
    - OrderService <> Vehicle
    - @RestController
       - @EmployeeRestController with all CRUD operations
-      -  Postman and Swagger
+      - Postman and Swagger
+      - @JsonIdentityInfo(generator = ObjectIdGenerators.PropertyGenerator.class, property = "id") at _entities_
  
 
 
