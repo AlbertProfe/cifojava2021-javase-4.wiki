@@ -7,6 +7,7 @@ JPA @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
 - Applications.properties
 - Classes: JPA @Entity Employee and CrudRepository Interface
 - Database: H2 (local or in Memory) and ddl.auto
+
 JPA **and REST API** @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable and @RestController
 - Rest Controller (Postman and Swagger)
 
