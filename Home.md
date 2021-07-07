@@ -19,7 +19,7 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
 - amazonDeliver3 : `n:m` without @Entity as TA (_Product_)
    - Employee <> OrderService <> **Shop <> Product**
    - OrderService <> Vehicle
-- amazonDeliver4 : `n:m` ** without CommandLineRunner**
+- amazonDeliver4 : `n:m`  **without CommandLineRunner**
    - Employee <> OrderService <> Shop <> Product
    - OrderService <> Vehicle
    - Postman and Swagger to @RestController (@EmployeeRestController)
