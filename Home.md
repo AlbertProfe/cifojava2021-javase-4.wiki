@@ -2,7 +2,8 @@ Welcome to the cifojava2021-javase-4 wiki!
 
 # cifojava2021-javase-4
 JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable and @RestController
-- Spring Boot JPA **without** @Controller, View and Thymeleaf so we use **CommandLineRunner**
+- Spring Boot JPA **without** @Controller, View and Thymeleaf
+- So we use **CommandLineRunner** to test JPA _entities_.
 - Applications.properties
 - Classes: JPA @Entity Employee and CrudRepository Interface
 - Database: H2 (local or in Memory) and ddl.auto
@@ -11,15 +12,22 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
 
 ## amazonDeliver (java-EE spring)
 
-- amazonDeliver : `n:m` with `1:n` `n:1` @Entity as TA (_OrderService_) 
+- amazonDeliver : `n:m` with `1:n` `n:1`
+   - @Entity as TA (_OrderService_)
+   - with _CommandLineRunner_ 
    - **Employee <> OrderService <> Shop**
-- amazonDeliver2 : `n:m` with `1:n` `n:1` add another @Entity to OrderService (_Vehicle_)
+- amazonDeliver2 : `n:m` with `1:n` `n:1`
+   -  add another @Entity to OrderService (_Vehicle_)
+   - with _CommandLineRunner_ 
    - Employee <> OrderService <> Shop 
    - **OrderService <> Vehicle**
-- amazonDeliver3 : `n:m` without @Entity as TA (_Product_)
+- amazonDeliver3 : `n:m`
+   - without @Entity as TA (_Product_)
+   - with _CommandLineRunner_ 
    - Employee <> OrderService <> **Shop <> Product**
    - OrderService <> Vehicle
 - amazonDeliver4 : `n:m`  **without CommandLineRunner**
+   - web Project
    - Employee <> OrderService <> Shop <> Product
    - OrderService <> Vehicle
    - Postman and Swagger to @RestController (@EmployeeRestController)
