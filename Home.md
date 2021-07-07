@@ -11,9 +11,9 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
 
 ## amazonDeliver (java-EE spring)
 
-- amazonDeliver : `n:m` with @Entity as TA (_OrderService_)
+- amazonDeliver : `n:m` with `1:n` `n:1` @Entity as TA (_OrderService_) 
    - **Employee <> OrderService <> Shop**
-- amazonDeliver2 : `n:m` add another @Entity to OrderService (_Vehicle_)
+- amazonDeliver2 : `n:m` with `1:n` `n:1` add another @Entity to OrderService (_Vehicle_)
    - Employee <> OrderService <> Shop 
    - **OrderService <> Vehicle**
 - amazonDeliver3 : `n:m` without @Entity as TA (_Product_)
