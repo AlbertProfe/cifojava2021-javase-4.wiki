@@ -59,6 +59,4 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
    - Employee <> Enrollment <> Course
 
 
-<img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeExpenses5.png" width="600">
-
 <a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeExpenses5.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeExpenses5.png" width="600"></a>
