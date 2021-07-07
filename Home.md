@@ -30,7 +30,9 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
    - web Project
    - Employee <> OrderService <> Shop <> Product
    - OrderService <> Vehicle
-   - Postman and Swagger to @RestController (@EmployeeRestController)
+   - @RestController
+      - @EmployeeRestController with all CRUD operations
+      -  Postman and Swagger
  
 
 
