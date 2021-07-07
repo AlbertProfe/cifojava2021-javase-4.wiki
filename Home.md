@@ -52,7 +52,7 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
    - Employee <> Expense
    - Employee <> Holidays
    - Employee <> EnrollmentCourse
-- employeeExpenses4: `n:m` TA as two @Entity and `1:n` `n:1`
+- employeeExpenses5: `n:m` TA as two @Entity and `1:n` `n:1`
    - Employee <> Expense
    - Employee <> Holidays
    - Employee <> Enrollment <> Course
