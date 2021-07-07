@@ -26,8 +26,8 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
    - with _CommandLineRunner_ 
    - Employee <> OrderService <> **Shop <> Product**
    - OrderService <> Vehicle
-- amazonDeliver4 : `n:m`  **without CommandLineRunner**
-   - web Project
+- amazonDeliver4 : `n:m` 
+   - web Project **without CommandLineRunner**
    - Employee <> OrderService <> Shop <> Product
    - OrderService <> Vehicle
    - @RestController
