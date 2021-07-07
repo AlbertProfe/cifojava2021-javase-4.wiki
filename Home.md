@@ -2,7 +2,7 @@ Welcome to the cifojava2021-javase-4 wiki!
 
 # cifojava2021-javase-4
 JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable and @RestController
-- Spring Boot JPA without @Controller, View and Thymeleaf
+- Spring Boot JPA **without** @Controller, View and Thymeleaf so we use **CommandLineRunner**
 - Applications.properties
 - Classes: JPA @Entity Employee and CrudRepository Interface
 - Database: H2 (local or in Memory) and ddl.auto
