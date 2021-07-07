@@ -36,7 +36,7 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
       - @JsonIdentityInfo(generator = ObjectIdGenerators.PropertyGenerator.class, property = "id") at _entities_
  
 
-<img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png" width="400">
+<img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png" width="600">
 
 ## employeeExpenses (java-EE spring)
 
@@ -59,3 +59,6 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
    - Employee <> Enrollment <> Course
 
 
+<img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeExpenses5.png" width="600">
+
+<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeExpenses5.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeExpenses5.png" width="600"></a>
