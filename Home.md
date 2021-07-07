@@ -35,7 +35,7 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
       - Postman and Swagger
       - @JsonIdentityInfo(generator = ObjectIdGenerators.PropertyGenerator.class, property = "id") at _entities_
  
-![amazon UML](https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png)
+![amazon UML](https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png | width=100)
 
 
 ## employeeExpenses (java-EE spring)
