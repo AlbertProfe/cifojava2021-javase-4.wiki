@@ -31,7 +31,7 @@ JPA and REST API @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinTable
 - employeeExpenses: `1:m` uniderctional 
 - employeeExpenses2: `n:m` bidectioanl
 - employeeExpenses3: `n:m` TA without @Entity
-- employeeExpenses4: `n:m` TA as @Entity
-- employeeExpenses4: `n:m` TA as two @Entity
+- employeeExpenses4: `n:m` TA as @Entity and `1:n` `n:1`
+- employeeExpenses4: `n:m` TA as two @Entity and `1:n` `n:1`
 
 
