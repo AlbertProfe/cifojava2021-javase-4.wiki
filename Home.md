@@ -46,7 +46,7 @@ JPA **and REST API** @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinT
            - class: SpringFoxConfig
            - Dependency
            - Main @Bean
-           - Open URL
+           - Open URL: http://localhost:8086/swagger-ui.htm
       - @JsonIdentityInfo(generator = ObjectIdGenerators.PropertyGenerator.class, property = "id") at _entities_ 
 
 
