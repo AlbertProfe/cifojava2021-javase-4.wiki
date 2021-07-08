@@ -29,12 +29,12 @@ JPA **and REST API** @OneToMany, @ManyToOne, @ManyToMany and @JoinColumn, @JoinT
    - Employee <> OrderService <> **Shop <> Product**
    - OrderService <> Vehicle
 - amazonDeliver4 : `n:m` 
-   - web Project **without CommandLineRunner**
+   - web Project (we don't need **CommandLineRunner** because it is a web project now wiht @RestController **but** we leave it to fill the db)
    - Employee <> OrderService <> Shop <> Product
    - OrderService <> Vehicle
    - @RestController
       - @EmployeeRestController with all CRUD operations
-      - Postman and Swagger
+      - Postman
       - @JsonIdentityInfo(generator = ObjectIdGenerators.PropertyGenerator.class, property = "id") at _entities_
  
 <a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/amazon.png" width="600"></a>
